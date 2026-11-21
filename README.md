@@ -51,4 +51,4 @@ Dieses Repository beinhaltet eine automatisierte Python-Auswertungs- und Messtec
 
 ## Tech Stack & Author
 * **Languages & Libraries:** Python 3.10+, `NumPy`, `Pandas`, `SciPy`, `Matplotlib`
-* **Author:** Mahmoud Alnadi — Hydrogen Technology Engineering (GJU / THWS)
+* **Author:** Mahmoud Alnadi — Hydrogen Technology Engineering (THWS)
