@@ -29,10 +29,10 @@ $$
 u_{\text{syst}} = \sqrt{\left(\frac{\partial Q_L}{\partial (\Delta p)} \cdot u_{\Delta p}\right)^2 + \left(\frac{\partial Q_L}{\partial V_{\text{ges}}} \cdot u_V\right)^2 + \left(\frac{\partial Q_L}{\partial (\Delta t)} \cdot u_{\Delta t}\right)^2}
 $$
 
-**3. Total Measurement Uncertainty ($u_{\text{ges}}$, P = 95 %)**:
+**3. Total Measurement Uncertainty ($u_{\text{ges}}$, P = 95 %):**
 
 $$
-u_{\text{ges}} = \sqrt{u_{\text{syst}}^2 + CI_{95\%}^2}, \quad CI_{95\%} = \frac{t_{0.95;\,4} \cdot s}{\sqrt{n}}
+u_{\text{ges}} = \sqrt{u_{\text{syst}}^2 + CI_{95}^2}, \quad CI_{95} = \frac{t_{0.95;\,4} \cdot s}{\sqrt{n}}
 $$
 
 ### Key Results (Test Rig: V_ges = 1.01 l, n = 5, P = 95 %)
